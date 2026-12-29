@@ -9,7 +9,7 @@
 Скопируйте шаблон в личное сообщение. Большой отчёт не требуется.
 
 ```text
-DEREVO Translate 0.10.0 Standard
+DEREVO Translate 0.10.1 Standard
 Windows и приложение —
 Что я делал —
 Пример без личных данных —

@@ -4,25 +4,39 @@
 
 ## Install on Windows
 
-[Download the English installer · 249 MB](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.0/DEREVO-Translate-0.10.0-Standard-EN-Setup-x64.exe). It includes the app, both OPUS-MT INT8 models and the English browser extension. You only need the EXE.
+[Download the installer · 249 MB](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.1/DEREVO-Translate-0.10.1-Standard-Setup-x64.exe). It includes the app, both OPUS-MT INT8 models and the bilingual browser extension. You only need the EXE.
 
 - Use Windows 10 version 2004 or later, or Windows 11, on x64. Allow about 1 GB of free space.
-- Save drafts and quit DEREVO Translate from the system tray before installing. The English edition uses the same folder and browser connection as the Russian edition. Choose one edition. Avoid installing over a newer version.
+- Save drafts and quit DEREVO Translate from the system tray before installing. Avoid installing over a newer version.
 - Run the installer. Missing Visual C++ x64 or Windows text recognition components may require an internet connection to Microsoft, administrator approval or a restart.
 - Open **DEREVO Translate** from Start. **Standard** runs on your CPU. **Auto** detects the source language. The Advanced model is outside this package.
+
+Setup offers Russian on a Russian-language Windows installation and English otherwise. Choose **Русский** or **English** for the initial interface in both the desktop app and the extension.
+
+### Change the interface language
+
+**Desktop** — click the gear next to **?** and open **Settings → Interface language**. In Russian, look for **Настройки → Язык интерфейса**.
+
+**Browser** — open the DEREVO Translate extension menu and use **Interface language** at the top. On a Russian interface, look for **Язык интерфейса**.
+
+Choose **Use Windows language**, **Русский** or **English**. Your choices are saved separately on this PC and in this browser profile. You can switch without changing your text, translation direction or library. Other Windows languages default to English.
+
+![Change the interface language](media/settings-en.png)
+
+Upgrading from 0.10.0? Save your drafts, quit the app from the tray and run the new installer. If the language selector is missing, reload the extension on the browser’s extensions page and refresh your tabs.
 
 ### Verify the download
 
 This installer has no publisher signature. Keep Windows protection enabled. Open PowerShell in your download folder and run
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\DEREVO-Translate-0.10.0-Standard-EN-Setup-x64.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\DEREVO-Translate-0.10.1-Standard-Setup-x64.exe'
 ```
 
-Compare the result with [SHA256SUMS-EN.txt](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.0/SHA256SUMS-EN.txt). If it differs, do not run the file.
+Compare the result with [SHA256SUMS.txt](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.1/SHA256SUMS.txt). If it differs, do not run the file.
 
 ```text
-9dcc1611686768e7388c61de9e68b29dc0c4427a1521c7ac2b3beea5ed074206
+74c8ca501ef9eaaf55ba3af1a3ed6b9ec21fbb1c9a013ce5ac5adc0218ba2dc1
 ```
 
 ## Try the shortcuts
@@ -58,7 +72,7 @@ Gmail, Telegram Web and LinkedIn can show a reply card automatically. If saving 
 | Shortcut does nothing | Open **? → Diagnostics**. Check whether another app uses the same shortcut |
 | Image translation fails | Check Russian and English OCR in **Diagnostics** and confirm Windows Update is available |
 | Visual C++ setup fails | Install [Microsoft Visual C++ x64](https://aka.ms/vc14/vc_redist.x64.exe) and rerun Setup |
-| Browser cannot connect | Check that both components are 0.10.0 on the same PC. Check the extension folder and rerun Setup if registration is missing |
+| Browser cannot connect | Check that both components are 0.10.1 on the same PC. Check the extension folder and rerun Setup if registration is missing |
 | Toolbar is missing | Reload a regular web page. Browser settings and other internal pages restrict extensions |
 | OCR misses text | Zoom in and select a single line. If you can highlight the text, use Ctrl + Alt + T instead |
 

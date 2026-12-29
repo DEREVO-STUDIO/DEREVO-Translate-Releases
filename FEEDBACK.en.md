@@ -7,7 +7,7 @@ Reply privately to the person who sent you the link. Even if everything worked, 
 ## Quick reply
 
 ```text
-DEREVO Translate 0.10.0 Standard · English
+DEREVO Translate 0.10.1 Standard · English
 Windows version and app —
 What I tried —
 Example with fictional text —

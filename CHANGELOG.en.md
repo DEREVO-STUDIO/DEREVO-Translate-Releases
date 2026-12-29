@@ -2,6 +2,12 @@
 
 [English home](README.en.md)　·　[Setup](TESTING.en.md)　·　[Русский](CHANGELOG.md)
 
+## 0.10.1 Standard · Windows x64
+
+- One installer for Russian and English. Setup suggests a language using Windows display settings.
+- Change the interface language independently in the desktop app and the browser popup. Each remembers your choice.
+- Both translation models and the shared library are unchanged. [Setup guide](TESTING.en.md).
+
 ## 0.10.0 Standard · Windows x64
 
 - Choose an English or Russian installer. The English edition includes English desktop controls, help, diagnostics, feedback and browser controls.

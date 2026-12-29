@@ -2,19 +2,34 @@
 
 # DEREVO Translate for Windows
 
-**English interface · English ↔ Russian · 0.10.0 Standard**
+**English and Russian interface · English ↔ Russian · 0.10.1 Standard**
 
 Translate a chat, a draft or text in an image on your computer. Both translation models run locally on the CPU. No graphics card or subscription is required.
 
-## [Download the English installer for Windows x64 · 249 MB](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.0/DEREVO-Translate-0.10.0-Standard-EN-Setup-x64.exe)
+## [Download the installer for Windows x64 · 249 MB](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.1/DEREVO-Translate-0.10.1-Standard-Setup-x64.exe)
 
-[Setup and troubleshooting](TESTING.en.md)　·　[Offline guide with six GIFs](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.0/DEREVO-Translate-0.10.0-Guide-EN.zip)　·　[Give feedback](FEEDBACK.en.md)　·　[Русский](README.md)
+[Setup and troubleshooting](TESTING.en.md)　·　[Offline guide with six GIFs](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.1/DEREVO-Translate-0.10.1-Guide.zip)　·　[Give feedback](FEEDBACK.en.md)　·　[Русский](README.md)
 
-Use Windows 10 version 2004 or later, or Windows 11, on x64. Download **one installer**. The English and Russian editions share the same installation folder. This installer is unsigned. [Verify the SHA-256 checksum](TESTING.en.md#verify-the-download) and keep Windows protection enabled.
+Use Windows 10 version 2004 or later, or Windows 11, on x64. One download includes both languages. This installer is unsigned. [Verify the SHA-256 checksum](TESTING.en.md#verify-the-download) and keep Windows protection enabled.
+
+Setup offers Russian on a Russian-language Windows installation and English otherwise. Choose **Русский** or **English** for the initial interface in both the desktop app and the extension.
+
+<details>
+<summary><b>Change the interface language</b></summary>
+
+**Desktop** — click the gear next to **?** and open **Settings → Interface language**. In Russian, look for **Настройки → Язык интерфейса**.
+
+**Browser** — open the DEREVO Translate extension menu and use **Interface language** at the top. On a Russian interface, look for **Язык интерфейса**.
+
+Choose **Use Windows language**, **Русский** or **English**. Your choices are saved separately on this PC and in this browser profile. You can switch without changing your text, translation direction or library. Other Windows languages default to English.
+
+![Change the interface language](media/settings-en.png)
+
+</details>
 
 ## Try it in a minute
 
-1. Run the English installer. If any Microsoft components are missing, Setup may need internet access and administrator approval.
+1. Run the installer. If any Microsoft components are missing, Setup may need internet access and administrator approval.
 2. Open **DEREVO Translate** from Start and click **Example**. For a Russian-to-English test, paste the sentence below. You should see “Thanks for your help!”
 3. Select a phrase in another window and press **Ctrl + Alt + T**. Review the translation and press **Esc** to close the preview.
 
@@ -58,4 +73,4 @@ Press **Ctrl + Alt + S** to capture one area or **Ctrl + Alt + L** for live tran
 
 Reply privately to the person who sent you this link. Which app did you try? Did you get the result you expected? One made-up example is enough. Please leave out private conversations. No GitHub account is needed.
 
-[Feedback template and report demo](FEEDBACK.en.md)　·　[Release history](CHANGELOG.en.md)　·　[All downloads](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/tag/v0.10.0)
+[Feedback template and report demo](FEEDBACK.en.md)　·　[Release history](CHANGELOG.en.md)　·　[All downloads](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/tag/v0.10.1)

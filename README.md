@@ -2,13 +2,28 @@
 
 # DEREVO Translate
 
-**Windows x64　·　Русский ↔ English　·　0.10.0 Standard**
+**Windows x64　·　Русский ↔ English　·　0.10.1 Standard**
 
 Переводите переписку, документацию и текст на экране. Обе языковые модели уже в установщике. Перевод выполняется на процессоре вашего компьютера. Видеокарта и подписка не нужны.
 
-**[Скачать для Windows · 249 МБ](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.0/DEREVO-Translate-0.10.0-Standard-Setup-x64.exe)**　·　[Как установить](TESTING.md)　·　[Оставить отзыв](FEEDBACK.md)　·　[English installer and guide](README.en.md)
+**[Скачать для Windows · 249 МБ](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.1/DEREVO-Translate-0.10.1-Standard-Setup-x64.exe)**　·　[Как установить](TESTING.md)　·　[Оставить отзыв](FEEDBACK.md)　·　[English guide](README.en.md)
 
-> Нужна Windows 10 версии 2004 или новее либо Windows 11 на x64. Установщик пока без подписи издателя. [Проверить SHA-256](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.0/SHA256SUMS.txt). Если Windows блокирует установку, не отключайте защиту.
+> Нужна Windows 10 версии 2004 или новее либо Windows 11 на x64. Установщик пока без подписи издателя. [Проверить SHA-256](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.1/SHA256SUMS.txt). Если Windows блокирует установку, не отключайте защиту.
+
+При первой установке на русской Windows предлагается русский язык, на остальных системах — английский. Выберите **Русский** или **English** для программы и расширения.
+
+<details>
+<summary><b>Как изменить язык интерфейса</b></summary>
+
+**Программа** — нажмите шестерёнку рядом с **?**. Откроется раздел **Настройки → Язык интерфейса**. В английском интерфейсе это **Settings → Interface language**.
+
+**Браузер** — откройте меню расширения DEREVO Translate и найдите **Язык интерфейса** вверху. В английском интерфейсе это **Interface language**.
+
+Выберите **Как в Windows**, **Русский** или **English**. Программа и профиль браузера запоминают выбор отдельно. Текст, направление перевода и библиотека сохраняются. Для остальных языков Windows используется английский.
+
+![Как изменить язык интерфейса](media/settings-ru.png)
+
+</details>
 
 ## Первый перевод за минуту
 
@@ -48,13 +63,13 @@
 ![Перевод области экрана в Windows](media/screen.gif)
 </details>
 
-Демонстрации сделаны на вымышленных примерах. Курсор и подписи добавлены для наглядности. Ролики про ответ, доску и область экрана записаны в 0.9.0. В 0.10.0 эти действия сохранились.
+Демонстрации сделаны на вымышленных примерах. Курсор и подписи добавлены для наглядности. Ролики про ответ, доску и область экрана записаны в 0.9.0. В 0.10.1 эти действия сохранились.
 
 ## Помогите проверить переводчик
 
 Попробуйте одну свою фразу в обе стороны. Если изменился смысл или непонятно, куда нажать, напишите тому, кто прислал ссылку. Достаточно приложения, вымышленного примера и ожидаемого результата. **[Шаблон и пример отзыва](FEEDBACK.md)**.
 
-[Весь релиз](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/tag/v0.10.0)　·　[Гайд с GIF для просмотра без интернета](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.0/DEREVO-Translate-0.10.0-Guide.zip)　·　[История версий](CHANGELOG.md)
+[Весь релиз](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/tag/v0.10.1)　·　[Гайд с GIF для просмотра без интернета](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.1/DEREVO-Translate-0.10.1-Guide.zip)　·　[История версий](CHANGELOG.md)
 
 ---
 
