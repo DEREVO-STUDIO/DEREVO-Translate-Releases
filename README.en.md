@@ -10,6 +10,8 @@ Translate a chat, a draft or text in an image on your computer. Both translation
 
 [Setup and troubleshooting](TESTING.en.md)　·　[Offline guide with six GIFs](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.1/DEREVO-Translate-0.10.1-Guide.zip)　·　[Give feedback](FEEDBACK.en.md)　·　[Русский](README.md)
 
+**Follow DEREVO Tools**　·　[X · EN](https://x.com/DEREVOTools)　·　[YouTube · EN](https://www.youtube.com/@DEREVOTools)　·　[Telegram · RU](https://t.me/derevotools)
+
 Use Windows 10 version 2004 or later, or Windows 11, on x64. One download includes both languages. This installer is unsigned. [Verify the SHA-256 checksum](TESTING.en.md#verify-the-download) and keep Windows protection enabled.
 
 Setup offers Russian on a Russian-language Windows installation and English otherwise. Choose **Русский** or **English** for the initial interface in both the desktop app and the extension.
@@ -74,3 +76,7 @@ Press **Ctrl + Alt + S** to capture one area or **Ctrl + Alt + L** for live tran
 Reply privately to the person who sent you this link. Which app did you try? Did you get the result you expected? One made-up example is enough. Please leave out private conversations. No GitHub account is needed.
 
 [Feedback template and report demo](FEEDBACK.en.md)　·　[Release history](CHANGELOG.en.md)　·　[All downloads](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/tag/v0.10.1)
+
+---
+
+[DEREVO STUDIO](https://github.com/DEREVO-STUDIO)　·　[Meet DEREVO Tools on YouTube](https://youtu.be/SdHklzD70z8)

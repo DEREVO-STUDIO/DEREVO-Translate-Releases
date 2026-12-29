@@ -8,6 +8,8 @@
 
 **[Скачать для Windows · 249 МБ](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.1/DEREVO-Translate-0.10.1-Standard-Setup-x64.exe)**　·　[Как установить](TESTING.md)　·　[Оставить отзыв](FEEDBACK.md)　·　[English guide](README.en.md)
 
+**DEREVO Tools в соцсетях**　·　[Telegram · RU](https://t.me/derevotools)　·　[X · EN](https://x.com/DEREVOTools)　·　[YouTube · EN](https://www.youtube.com/@DEREVOTools)
+
 > Нужна Windows 10 версии 2004 или новее либо Windows 11 на x64. Установщик пока без подписи издателя. [Проверить SHA-256](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.1/SHA256SUMS.txt). Если Windows блокирует установку, не отключайте защиту.
 
 При первой установке на русской Windows предлагается русский язык, на остальных системах — английский. Выберите **Русский** или **English** для программы и расширения.
@@ -73,4 +75,4 @@
 
 ---
 
-**DEREVO Tools**　·　[Студия](https://github.com/DEREVO-STUDIO)　·　[Telegram](https://t.me/derevotools)　·　[X](https://x.com/DEREVOTools)　·　[YouTube](https://www.youtube.com/@DEREVOTools)
+[DEREVO STUDIO](https://github.com/DEREVO-STUDIO)　·　[Знакомство с DEREVO Tools на YouTube · EN](https://youtu.be/SdHklzD70z8)
