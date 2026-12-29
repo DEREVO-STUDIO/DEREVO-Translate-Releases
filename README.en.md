@@ -1,34 +1,61 @@
 ![DEREVO Tools](media/derevo-tools.png)
 
-# DEREVO Translate
+# DEREVO Translate for Windows
 
-**Windows x64 · English ↔ Russian · 0.10.0 Standard**
+**English interface · English ↔ Russian · 0.10.0 Standard**
 
-Translate text, browser conversations and selected areas of your screen. Both language models run locally on your CPU. The interface is in Russian.
+Translate a chat, a draft or text in an image on your computer. Both translation models run locally on the CPU. No graphics card or subscription is required.
 
-**[Download the Windows installer · 249 MB](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.0/DEREVO-Translate-0.10.0-Standard-Setup-x64.exe)** · [SHA-256](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.0/SHA256SUMS.txt) · [Русский](README.md)
+## [Download the English installer for Windows x64 · 249 MB](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.0/DEREVO-Translate-0.10.0-Standard-EN-Setup-x64.exe)
 
-## Get started
+[Setup and troubleshooting](TESTING.en.md)　·　[Offline guide with six GIFs](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.0/DEREVO-Translate-0.10.0-Guide-EN.zip)　·　[Give feedback](FEEDBACK.en.md)　·　[Русский](README.md)
 
-1. Use Windows 10 version 2004 or later, or Windows 11, on x64. Close any running copy before installing. Avoid downgrading an existing installation. This installer is unsigned. Verify its checksum and keep Windows protection enabled.
-2. Run the EXE. If needed, Setup downloads Visual C++ x64 and language recognition components from Microsoft. This can require internet access, administrator approval and a restart.
-3. Open DEREVO Translate from Start. Choose **Standard** and paste `Спасибо за помощь!`. You should see “Thanks for your help!” The small **Авто** button detects the input language. Advanced is not included.
-4. Select a phrase in another app and press **Ctrl + Alt + T**. Press **Esc** to close the preview. Use **Ctrl + Alt + D** to toggle the main window, **Ctrl + Alt + S** to read an image, or **Ctrl + Alt + L** to toggle live translation.
+Use Windows 10 version 2004 or later, or Windows 11, on x64. Download **one installer**. The English and Russian editions share the same installation folder. This installer is unsigned. [Verify the SHA-256 checksum](TESTING.en.md#verify-the-download) and keep Windows protection enabled.
 
-![Translate a sentence in the desktop app](media/desktop-010.gif)
+## Try it in a minute
 
-## Optional browser extension
+1. Run the English installer. If any Microsoft components are missing, Setup may need internet access and administrator approval.
+2. Open **DEREVO Translate** from Start and click **Example**. For a Russian-to-English test, paste the sentence below. You should see “Thanks for your help!”
+3. Select a phrase in another window and press **Ctrl + Alt + T**. Review the translation and press **Esc** to close the preview.
 
-Tested in Opera GX. The extension can read text on regular HTTP and HTTPS pages. Install it only where you have permission to process page content.
+```text
+Спасибо за помощь!
+```
 
-Open **? → Браузер** in the app. Choose your browser, open its extensions page, enable Developer mode and select **Load unpacked**. Use **Скопировать путь** to copy the extension folder path. The default is `%LOCALAPPDATA%\Programs\DEREVO Translate\extension`.
+![Translate an English message and copy the result](media/desktop-010-en.gif)
 
-Open the extension and select **Проверить связь и оставить отзыв** to test the connection. Save your drafts and reload the tabs. Click **RU** or **EN** to translate a page, then click again to restore the original. The pencil opens a draft translation. Review it before replacing the draft. You control when to send. Uncheck the memory option if you do not want to save edits locally.
+## Read a conversation in your language
 
-![Live chat translation and restoring the original](media/chat-010.gif)
+[Connect the optional browser extension](TESTING.en.md#connect-your-browser). On a regular web page, click **EN** to read Russian in English or **RU** for the other direction. New messages are translated as they appear. Click the same button again to restore the page.
 
-## Feedback
+![Translate a chat into Russian and restore the original English messages](media/chat-010-en.gif)
 
-Reply privately to the person who shared this link. Include your Windows version, app, language direction, a fictional example, what happened and what you expected. You can also use **? → Отзыв → Сохранить отчёт** to save a JSON report. Review it locally and share it manually. Please exclude private conversations and confidential details.
+<details>
+<summary><b>Write a reply without sending it</b></summary>
 
-[Release notes](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/tag/v0.10.0) · [DEREVO STUDIO](https://github.com/DEREVO-STUDIO) · [Telegram](https://t.me/derevotools)
+Click in an empty draft, type a sentence and click the pencil. Review the translation, then choose **Replace**. You still control when to send it. On supported sites you may also see an automatic reply card. Clear the save checkbox to keep edits out of your personal library.
+
+![Translate a draft, check it and replace the text](media/reply-010-en.gif)
+</details>
+
+<details>
+<summary><b>Translate a note on a board</b></summary>
+
+Enter text editing mode. Select the phrase, click the pencil and choose **Expand** to compare both versions. Use **Copy** for complex formatting. Try a private test board first. Others may see edits immediately.
+
+![Compare a note and its translation on a sample board](media/board-010-en.gif)
+</details>
+
+<details>
+<summary><b>Read text on the screen</b></summary>
+
+Press **Ctrl + Alt + S** to capture one area or **Ctrl + Alt + L** for live translation. Drag around text inside a single window. Hold **Alt** to see the original. Press **Ctrl + Alt + L** again to stop.
+
+![Illustration of selecting a screen area for live translation](media/screen-010-en.gif)
+</details>
+
+## Tell me how it went
+
+Reply privately to the person who sent you this link. Which app did you try? Did you get the result you expected? One made-up example is enough. Please leave out private conversations. No GitHub account is needed.
+
+[Feedback template and report demo](FEEDBACK.en.md)　·　[Release history](CHANGELOG.en.md)　·　[All downloads](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/tag/v0.10.0)

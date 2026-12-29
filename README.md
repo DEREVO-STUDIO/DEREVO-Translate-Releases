@@ -6,7 +6,7 @@
 
 Переводите переписку, документацию и текст на экране. Обе языковые модели уже в установщике. Перевод выполняется на процессоре вашего компьютера. Видеокарта и подписка не нужны.
 
-**[Скачать для Windows · 249 МБ](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.0/DEREVO-Translate-0.10.0-Standard-Setup-x64.exe)**　·　[Как установить](TESTING.md)　·　[Оставить отзыв](FEEDBACK.md)　·　[English](README.en.md)
+**[Скачать для Windows · 249 МБ](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.0/DEREVO-Translate-0.10.0-Standard-Setup-x64.exe)**　·　[Как установить](TESTING.md)　·　[Оставить отзыв](FEEDBACK.md)　·　[English installer and guide](README.en.md)
 
 > Нужна Windows 10 версии 2004 или новее либо Windows 11 на x64. Установщик пока без подписи издателя. [Проверить SHA-256](https://github.com/DEREVO-STUDIO/DEREVO-Translate-Releases/releases/download/v0.10.0/SHA256SUMS.txt). Если Windows блокирует установку, не отключайте защиту.
 

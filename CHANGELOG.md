@@ -1,6 +1,6 @@
 # DEREVO Translate · История изменений
 
-[Главная](README.md)　·　[English](README.en.md)　·　[Проверка сборки](TESTING.md)
+[Главная](README.md)　·　[English](CHANGELOG.en.md)　·　[Проверка сборки](TESTING.md)
 
 ## 0.10.0 Standard · Windows x64
 

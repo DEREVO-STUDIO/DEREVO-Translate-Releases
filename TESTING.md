@@ -1,6 +1,6 @@
 # Установка и проверка · 0.10.0 Standard
 
-[На главную](README.md)　·　[Отзыв](FEEDBACK.md)　·　[English](README.en.md)
+[На главную](README.md)　·　[Отзыв](FEEDBACK.md)　·　[English](TESTING.en.md)
 
 ## 1. Установка в Windows
 
